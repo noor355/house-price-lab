@@ -8,7 +8,7 @@ def home():
 
 @app.route("/about")
 def about():
-    return "This is the about page"
+    return "About Page - Modified in main branch"
 
 @app.route("/login")
 def login():
