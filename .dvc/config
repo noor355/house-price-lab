@@ -1,0 +1,5 @@
+['remote "myremote"']
+    url = /tmp/dvc-remote
+[core]
+    remote = myremote
+
