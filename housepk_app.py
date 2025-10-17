@@ -8,7 +8,7 @@ def home():
 
 @app.route("/about")
 def about():
-    return "This is the about page"
+    return "About Us Page - Modified by Team Member 3"
 
 @app.route("/login")
 def login():
