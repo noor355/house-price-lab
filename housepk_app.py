@@ -14,5 +14,9 @@ def about():
 def login():
     return "Login page - Team Member 1"
 
+@app.route("/dashboard")
+def dashboard():
+    return "Dashboard Page - Team Member 2"
+
 if __name__ == "__main__":
     app.run(debug=True, port=5000)
